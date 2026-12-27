@@ -1,0 +1,10 @@
+# Persoenliches und Laufzeitdaten
+einstellungen.json
+nullpunkt_ok
+*.log
+*.raw
+backup/
+
+__pycache__/
+.DS_Store
+app/cache/
